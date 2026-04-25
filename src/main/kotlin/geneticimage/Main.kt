@@ -45,8 +45,8 @@ fun main(args: Array<String>) {
 //  println(node.eval())
 
 //  val img = BufferedImage(100)
-  val xResolution = 1000
-  val yResolution = 1000
+  val xResolution = 100
+  val yResolution = 100
   val img = BufferedImage(xResolution, yResolution, BufferedImage.TYPE_INT_ARGB)
 
   val xMinimum = -1

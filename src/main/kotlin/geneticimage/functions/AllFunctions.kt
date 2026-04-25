@@ -2,7 +2,9 @@ package geneticimage.functions
 
 import geneticimage.fn.MaterializedFn
 import kotlin.reflect.KType
+import geneticimage.annotation.FnCatalogue
 
+@FnCatalogue
 object AllFunctions {
   private val allGroups = listOf(Algebraic, Context, Constants)
 
