@@ -1,5 +1,6 @@
 package geneticimage.functions
 
+import geneticimage.annotation.FnCatalogue
 import geneticimage.fn.Fn
 import geneticimage.fn.FnGroup
 import geneticimage.fn.FnState
@@ -12,7 +13,7 @@ import kotlin.math.sqrt
 
 // always use 'To', not 'From' ?
 // we can
-
+@FnCatalogue
 object Algebraic : FnGroup() {
   object LDoubles : FnGroup() {
     object Add: Fn {fun eval(x: LDouble, y: LDouble) = x+y}
@@ -26,6 +27,13 @@ object Algebraic : FnGroup() {
       val a = Params.ParamLDouble()
       fun eval(x: LDouble, s: FnState) = x + s.get(a)
     }
+
+    // ***** This makes much more sense
+    // issue is that objects can't have constructors
+//    object Offset1(a: LDouble) : Fn {
+//      fun eval(x: LDouble) = x + a
+//    }
+
     object Scale : Fn {
       val a = Params.ParamLDouble()
       fun eval(x: LDouble, s: FnState) = x * s.get(a)

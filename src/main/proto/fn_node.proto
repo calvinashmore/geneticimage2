@@ -1,0 +1,34 @@
+
+edition = "2023";
+
+message FnTree {
+  FnNode root = 1;
+}
+
+message FnNode {
+  Fn fn = 1;
+  repeated FnNode children = 2;
+}
+
+message Fn {
+  string fn_name = 1; // class? something?
+  repeated FnParameter params = 2;
+}
+
+message FnParameter {
+  string name = 1;
+  FnValue value = 2;
+}
+
+// values for inputs & params
+message FnValue {
+
+  oneof value {
+    int32 int = 1;
+    double double = 2;
+    bytes bytes = 3;
+    // ...
+    // Do we want an actual like... extended definition for every input/param value? Or just use bytes for everything?
+    // there seems to be a json serializable thing...
+  }
+}

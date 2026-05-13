@@ -1,5 +1,6 @@
 package geneticimage.functions
 
+import geneticimage.annotation.FnCatalogue
 import geneticimage.fn.Fn
 import geneticimage.fn.FnContext
 import geneticimage.fn.FnGroup
@@ -12,6 +13,7 @@ import kotlin.math.atan2
 import kotlin.math.cos
 import kotlin.math.sin
 
+@FnCatalogue
 object Context: FnGroup() {
   object XY: Fn {fun eval() = FnContext.pos}
   object X: Fn {fun eval() = LDouble(FnContext.pos.x)}

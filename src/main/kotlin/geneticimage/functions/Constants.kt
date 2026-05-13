@@ -1,10 +1,12 @@
 package geneticimage.functions
 
+import geneticimage.annotation.FnCatalogue
 import geneticimage.fn.Fn
 import geneticimage.fn.FnGroup
 import geneticimage.fn.FnState
 import geneticimage.fn.FnState.Params
 
+@FnCatalogue
 object Constants : FnGroup() {
   object ConstLDouble : Fn {
     val a = Params.ParamLDouble()
