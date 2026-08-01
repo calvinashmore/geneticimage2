@@ -43,7 +43,10 @@ abstract class NodeFunction(
   // attractor. Might need to look up some of the old code to see how we managed this.
   fun setup() {}
 
-  abstract fun eval(inputs: List<Any>, context: FnContext): Any
+  abstract fun eval(
+    inputs: List<Any>,
+    state: FnState,
+    context: FnContext): Any
 
   class NameAndClass(
     val name: String,

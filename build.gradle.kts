@@ -1,7 +1,8 @@
 plugins {
   kotlin("jvm") version "2.3.0"
   id("com.google.devtools.ksp") version "2.3.0"
-  id("com.google.protobuf") version "0.10.0"
+//  id("com.google.protobuf") //version "0.10.0"
+//  id("kotlinx-serialization")
 }
 
 group = "GeneticImage"
@@ -15,7 +16,7 @@ dependencies {
   testImplementation(kotlin("test"))
 //  implementation("com.google.dagger:dagger-compiler:2.51.1")
 //  ksp("com.google.dagger:dagger-compiler:2.51.1")
-//  implementation(kotlin("reflect"))
+  implementation(kotlin("reflect"))
 
 //  implementation("org.jetbrains.kotlin:kotlin-reflect:2.1.10")
 
